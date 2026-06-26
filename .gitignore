@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Windows shortcuts
+*.lnk
+
+# Editor directories
+.vscode/
+.idea/
+
+# Node (if ever used)
+node_modules/
+
+# Logs
+*.log
